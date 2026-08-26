@@ -1,0 +1,67 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "reporting_period_and_form",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What document is stored in the FAQ repository and what period does it cover?"
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "The stored document is Alphabet's Form 10-Q quarterly report for the period ended March 31, 2026."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "stock_based_compensation",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What was the total stock-based compensation expense for the three months ended March 31, 2026?"
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "For the three months ended March 31, 2026, total stock-based compensation expense was $7.2 billion, compared to $5.5 billion for the same period in 2025."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "company_identification",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Which company filed the Form 10-Q in the FAQ repository?"
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "Alphabet Inc. (Google) filed the Form 10-Q."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
